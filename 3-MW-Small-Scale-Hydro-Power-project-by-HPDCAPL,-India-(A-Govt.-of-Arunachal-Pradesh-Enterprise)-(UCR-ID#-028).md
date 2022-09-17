@@ -1,4 +1,19 @@
-Welcome to the Project-028 wiki!
+![](https://miro.medium.com/max/599/1*KZ68a8PmFW3ZjIC8CchOhQ.png)
+
+Credits Issued: 6886 CoUs
+VINTAGE: 2020-2021
+______
+Serial Number: 0001-000001-002119-UCR-CoU-IN-028-23012020-31122020
+
+Vintage Year: 2020
+
+CoU's Available: 2,119
+________________________
+Serial Number: 0001-002464-006886-UCR-CoU-IN-028-01012021-31122021
+
+Vintage Year: 2021
+
+CoU's Available: 4,423
 _______________________________________________
 3 MW Small Scale Hydro Power project by HPDCAPL, India (A Govt. of Arunachal Pradesh Enterprise)
 UCR Member: CREDUCE TECHNOLOGIES PRIVATE LIMITED
